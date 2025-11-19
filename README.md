@@ -1,4 +1,4 @@
-Output before time consuming optimization:
+Output after memory optimization:
 ---
 Starting file processing (memory optimization)...
 
